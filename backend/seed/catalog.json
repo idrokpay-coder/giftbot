@@ -1,0 +1,2642 @@
+[
+ {
+  "slug": "algorithmcup",
+  "name": "Algorithm Cup",
+  "gifts": [
+   {
+    "number": 166,
+    "ton": 3000.0,
+    "model": "Bronze",
+    "backdrop": "Satin Gold",
+    "symbol": "Thor Hammer"
+   },
+   {
+    "number": 152,
+    "ton": 3333.0,
+    "model": "Bronze",
+    "backdrop": "Amber",
+    "symbol": "Trickster Fox"
+   },
+   {
+    "number": 74,
+    "ton": 3450.0
+   }
+  ]
+ },
+ {
+  "slug": "artisanbrick",
+  "name": "Artisan Brick",
+  "gifts": [
+   {
+    "number": 1953,
+    "ton": 133.0,
+    "model": "Ghost Trap",
+    "backdrop": "Amber",
+    "symbol": "Bottlenose"
+   },
+   {
+    "number": 6086,
+    "ton": 135.0,
+    "model": "Luggage",
+    "backdrop": "Pure Gold",
+    "symbol": "Lion Head"
+   },
+   {
+    "number": 4700,
+    "ton": 144.0
+   }
+  ]
+ },
+ {
+  "slug": "astralshard",
+  "name": "Astral Shard",
+  "gifts": [
+   {
+    "number": 4077,
+    "ton": 197.0,
+    "model": "Pure Silver",
+    "backdrop": "Neon Blue",
+    "symbol": "Wreath"
+   },
+   {
+    "number": 913,
+    "ton": 198.0,
+    "model": "Fractured",
+    "backdrop": "Jade Green",
+    "symbol": "Golden Scarab"
+   },
+   {
+    "number": 2329,
+    "ton": 199.0
+   }
+  ]
+ },
+ {
+  "slug": "bdaycandle",
+  "name": "B-Day Candle",
+  "gifts": [
+   {
+    "number": 228577,
+    "ton": 9.0,
+    "model": "Tender Flame",
+    "backdrop": "Neon Blue",
+    "symbol": "Maple"
+   },
+   {
+    "number": 23005,
+    "ton": 9.0,
+    "model": "Peachy",
+    "backdrop": "Desert Sand",
+    "symbol": "Acorn"
+   },
+   {
+    "number": 17681,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "berrybox",
+  "name": "Berry Box",
+  "gifts": [
+   {
+    "number": 26895,
+    "ton": 19.0,
+    "model": "Baubles",
+    "backdrop": "Desert Sand",
+    "symbol": "Lovely Kiss"
+   },
+   {
+    "number": 19085,
+    "ton": 19.0,
+    "model": "Kawaii",
+    "backdrop": "Pacific Green",
+    "symbol": "Double Bed"
+   },
+   {
+    "number": 28595,
+    "ton": 19.0
+   }
+  ]
+ },
+ {
+  "slug": "bigyear",
+  "name": "Big Year",
+  "gifts": [
+   {
+    "number": 27817,
+    "ton": 9.0,
+    "model": "YouTubes",
+    "backdrop": "Pine Green",
+    "symbol": "Hippo"
+   },
+   {
+    "number": 13958,
+    "ton": 9.0,
+    "model": "AC/DC",
+    "backdrop": "Pacific Green",
+    "symbol": "Plume Shako"
+   },
+   {
+    "number": 33763,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "blingbinky",
+  "name": "Bling Binky",
+  "gifts": [
+   {
+    "number": 9203,
+    "ton": 44.0,
+    "model": "Crystal Wings",
+    "backdrop": "Burnt Sienna",
+    "symbol": "Flamingo"
+   },
+   {
+    "number": 1832,
+    "ton": 46.0,
+    "model": "Regent",
+    "backdrop": "Mint Green",
+    "symbol": "Jellyfish"
+   },
+   {
+    "number": 6828,
+    "ton": 48.0
+   }
+  ]
+ },
+ {
+  "slug": "bondedring",
+  "name": "Bonded Ring",
+  "gifts": [
+   {
+    "number": 7316,
+    "ton": 67.0,
+    "model": "Ironwood",
+    "backdrop": "Lemongrass",
+    "symbol": "Kitsune Mask"
+   },
+   {
+    "number": 5041,
+    "ton": 71.0,
+    "model": "Yin Yang",
+    "backdrop": "Desert Sand",
+    "symbol": "Warhorse"
+   },
+   {
+    "number": 1369,
+    "ton": 75.0
+   }
+  ]
+ },
+ {
+  "slug": "bowtie",
+  "name": "Bow Tie",
+  "gifts": [
+   {
+    "number": 9075,
+    "ton": 11.0,
+    "model": "The Badger",
+    "backdrop": "Dark Lilac",
+    "symbol": "Bow Tie"
+   },
+   {
+    "number": 19830,
+    "ton": 11.0,
+    "model": "Strawberry",
+    "backdrop": "Purple",
+    "symbol": "Inca Sun"
+   },
+   {
+    "number": 44747,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "bunnymuffin",
+  "name": "Bunny Muffin",
+  "gifts": [
+   {
+    "number": 17029,
+    "ton": 18.0,
+    "model": "Mr. Souffle",
+    "backdrop": "Khaki Green",
+    "symbol": "Maple"
+   },
+   {
+    "number": 21154,
+    "ton": 18.0,
+    "model": "Mr. Souffle",
+    "backdrop": "Pure Gold",
+    "symbol": "Blossom"
+   },
+   {
+    "number": 39696,
+    "ton": 18.0
+   }
+  ]
+ },
+ {
+  "slug": "candycane",
+  "name": "Candy Cane",
+  "gifts": [
+   {
+    "number": 175474,
+    "ton": 9.0,
+    "model": "Final Offer",
+    "backdrop": "Carrot Juice",
+    "symbol": "New Year’s Eve"
+   },
+   {
+    "number": 63780,
+    "ton": 9.0,
+    "model": "Sweet Deal",
+    "backdrop": "Cappuccino",
+    "symbol": "Candy"
+   },
+   {
+    "number": 220968,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "chillflame",
+  "name": "Chill Flame",
+  "gifts": [
+   {
+    "number": 169031,
+    "ton": 9.0,
+    "model": "Paper Lantern",
+    "backdrop": "Chocolate",
+    "symbol": "Viper"
+   },
+   {
+    "number": 402335,
+    "ton": 9.0,
+    "model": "Paper Lantern",
+    "backdrop": "Hunter Green",
+    "symbol": "Sunflower"
+   },
+   {
+    "number": 245586,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "cloverpin",
+  "name": "Clover Pin",
+  "gifts": [
+   {
+    "number": 191950,
+    "ton": 10.0,
+    "model": "Fortune Cookie",
+    "backdrop": "Deep Cyan",
+    "symbol": "Corn"
+   },
+   {
+    "number": 36950,
+    "ton": 10.0,
+    "model": "Merrow",
+    "backdrop": "Hunter Green",
+    "symbol": "Monarch"
+   },
+   {
+    "number": 78809,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "cookieheart",
+  "name": "Cookie Heart",
+  "gifts": [
+   {
+    "number": 12430,
+    "ton": 11.0,
+    "model": "Choco Fudge",
+    "backdrop": "Desert Sand",
+    "symbol": "Nordic Wolf"
+   },
+   {
+    "number": 13089,
+    "ton": 11.0,
+    "model": "Lattice Pie",
+    "backdrop": "Lemongrass",
+    "symbol": "Gingerbread"
+   },
+   {
+    "number": 64757,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "creamybowl",
+  "name": "Creamy Bowl",
+  "gifts": [
+   {
+    "number": 139834,
+    "ton": 10.0,
+    "model": "Honey Hive",
+    "backdrop": "Old Gold",
+    "symbol": "Star Crown"
+   },
+   {
+    "number": 38193,
+    "ton": 10.0,
+    "model": "Honey Hive",
+    "backdrop": "Pacific Cyan",
+    "symbol": "Elf Hat"
+   },
+   {
+    "number": 139788,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "crystalball",
+  "name": "Crystal Ball",
+  "gifts": [
+   {
+    "number": 11745,
+    "ton": 24.0,
+    "model": "Tim Burton",
+    "backdrop": "Cappuccino",
+    "symbol": "Illuminati"
+   },
+   {
+    "number": 19887,
+    "ton": 25.0,
+    "model": "Spice Storm",
+    "backdrop": "Platinum",
+    "symbol": "Fish"
+   },
+   {
+    "number": 6785,
+    "ton": 25.0
+   }
+  ]
+ },
+ {
+  "slug": "cupidcharm",
+  "name": "Cupid Charm",
+  "gifts": [
+   {
+    "number": 4720,
+    "ton": 39.0,
+    "model": "Faerie",
+    "backdrop": "Orange",
+    "symbol": "Bouquet"
+   },
+   {
+    "number": 14325,
+    "ton": 40.0,
+    "model": "Cursed Room",
+    "backdrop": "Copper",
+    "symbol": "Fishing Hook"
+   },
+   {
+    "number": 3508,
+    "ton": 42.0
+   }
+  ]
+ },
+ {
+  "slug": "deskcalendar",
+  "name": "Desk Calendar",
+  "gifts": [
+   {
+    "number": 106496,
+    "ton": 10.0,
+    "model": "Pink Planner",
+    "backdrop": "Shamrock Green",
+    "symbol": "Pear"
+   },
+   {
+    "number": 212449,
+    "ton": 10.0,
+    "model": "Newsprint",
+    "backdrop": "Persimmon",
+    "symbol": "Wreath"
+   },
+   {
+    "number": 236555,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "diamondring",
+  "name": "Diamond Ring",
+  "gifts": [
+   {
+    "number": 28217,
+    "ton": 66.0,
+    "model": "Dorodango",
+    "backdrop": "Burgundy",
+    "symbol": "Moon Cross"
+   },
+   {
+    "number": 26994,
+    "ton": 75.0,
+    "model": "Peridot",
+    "backdrop": "Pistachio",
+    "symbol": "Heart Balloon"
+   },
+   {
+    "number": 29562,
+    "ton": 75.0
+   }
+  ]
+ },
+ {
+  "slug": "durovscap",
+  "name": "Durov’s Cap",
+  "gifts": [
+   {
+    "number": 4010,
+    "ton": 637.0,
+    "model": "Frosthorn",
+    "backdrop": "Chestnut",
+    "symbol": "Unicorn Head"
+   },
+   {
+    "number": 1141,
+    "ton": 639.0,
+    "model": "Creamsicle",
+    "backdrop": "French Blue",
+    "symbol": "Gold"
+   },
+   {
+    "number": 2936,
+    "ton": 639.0
+   }
+  ]
+ },
+ {
+  "slug": "durovsglasses",
+  "name": "Durov’s Glasses",
+  "gifts": [
+   {
+    "number": 3325,
+    "ton": 298.0,
+    "model": "Stardust",
+    "backdrop": "Malachite",
+    "symbol": "Ghost"
+   },
+   {
+    "number": 3030,
+    "ton": 300.0,
+    "model": "Retro Disco",
+    "backdrop": "Copper",
+    "symbol": "Bug"
+   },
+   {
+    "number": 2152,
+    "ton": 320.0
+   }
+  ]
+ },
+ {
+  "slug": "easteregg",
+  "name": "Easter Egg",
+  "gifts": [
+   {
+    "number": 36496,
+    "ton": 9.0,
+    "model": "Purple Bird",
+    "backdrop": "Emerald",
+    "symbol": "Baby Bottle"
+   },
+   {
+    "number": 136228,
+    "ton": 9.0,
+    "model": "Crown Prince",
+    "backdrop": "Light Olive",
+    "symbol": "High Heels"
+   },
+   {
+    "number": 75104,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "electricskull",
+  "name": "Electric Skull",
+  "gifts": [
+   {
+    "number": 8536,
+    "ton": 49.0,
+    "model": "Neon Green",
+    "backdrop": "Electric Purple",
+    "symbol": "Tarot Cards"
+   },
+   {
+    "number": 2766,
+    "ton": 50.0,
+    "model": "Neon Green",
+    "backdrop": "Tomato",
+    "symbol": "Lemon Slice"
+   },
+   {
+    "number": 3053,
+    "ton": 50.0
+   }
+  ]
+ },
+ {
+  "slug": "eternalcandle",
+  "name": "Eternal Candle",
+  "gifts": [
+   {
+    "number": 12658,
+    "ton": 13.0,
+    "model": "Cult Candle",
+    "backdrop": "Malachite",
+    "symbol": "Star"
+   },
+   {
+    "number": 17707,
+    "ton": 13.0,
+    "model": "Bronze Rose",
+    "backdrop": "Moonstone",
+    "symbol": "Night Bats"
+   },
+   {
+    "number": 29795,
+    "ton": 14.0
+   }
+  ]
+ },
+ {
+  "slug": "eternalrose",
+  "name": "Eternal Rose",
+  "gifts": [
+   {
+    "number": 15772,
+    "ton": 55.0,
+    "model": "Fallout",
+    "backdrop": "Sky Blue",
+    "symbol": "Flower"
+   },
+   {
+    "number": 6773,
+    "ton": 55.0,
+    "model": "Jade Bloom",
+    "backdrop": "Copper",
+    "symbol": "Sauron"
+   },
+   {
+    "number": 87,
+    "ton": 87.0
+   }
+  ]
+ },
+ {
+  "slug": "evileye",
+  "name": "Evil Eye",
+  "gifts": [
+   {
+    "number": 11205,
+    "ton": 17.0,
+    "model": "Press Play",
+    "backdrop": "Hunter Green",
+    "symbol": "Night Bats"
+   },
+   {
+    "number": 28915,
+    "ton": 17.0,
+    "model": "HAL 9000",
+    "backdrop": "Aquamarine",
+    "symbol": "Baphomet"
+   },
+   {
+    "number": 51807,
+    "ton": 17.0
+   }
+  ]
+ },
+ {
+  "slug": "faithamulet",
+  "name": "Faith Amulet",
+  "gifts": [
+   {
+    "number": 95753,
+    "ton": 12.0,
+    "model": "Stained Glass",
+    "backdrop": "Ranger Green",
+    "symbol": "Calm Wolf"
+   },
+   {
+    "number": 39489,
+    "ton": 12.0,
+    "model": "Sunrise",
+    "backdrop": "Desert Sand",
+    "symbol": "Gift Box"
+   },
+   {
+    "number": 82764,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "finepen",
+  "name": "Fine Pen",
+  "gifts": [
+   {
+    "number": 13852,
+    "ton": 15.0,
+    "model": "Elastic",
+    "backdrop": "Hunter Green",
+    "symbol": "Flashlight"
+   },
+   {
+    "number": 20778,
+    "ton": 15.0,
+    "model": "Airbrush",
+    "backdrop": "Emerald",
+    "symbol": "Fried Egg"
+   },
+   {
+    "number": 28557,
+    "ton": 15.0
+   }
+  ]
+ },
+ {
+  "slug": "flyingbroom",
+  "name": "Flying Broom",
+  "gifts": [
+   {
+    "number": 20844,
+    "ton": 20.0,
+    "model": "Dusk Duster",
+    "backdrop": "Amber",
+    "symbol": "Drug"
+   },
+   {
+    "number": 20869,
+    "ton": 20.0
+   },
+   {
+    "number": 20889,
+    "ton": 20.0
+   }
+  ]
+ },
+ {
+  "slug": "freshsocks",
+  "name": "Fresh Socks",
+  "gifts": [
+   {
+    "number": 103144,
+    "ton": 9.0,
+    "model": "Peg Leg",
+    "backdrop": "Pine Green",
+    "symbol": "Bubble Tea"
+   },
+   {
+    "number": 36501,
+    "ton": 9.0
+   },
+   {
+    "number": 11060,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "gemsignet",
+  "name": "Gem Signet",
+  "gifts": [
+   {
+    "number": 5990,
+    "ton": 105.0
+   },
+   {
+    "number": 1906,
+    "ton": 107.0
+   },
+   {
+    "number": 4701,
+    "ton": 119.0
+   }
+  ]
+ },
+ {
+  "slug": "genielamp",
+  "name": "Genie Lamp",
+  "gifts": [
+   {
+    "number": 2957,
+    "ton": 75.0
+   },
+   {
+    "number": 4646,
+    "ton": 75.0
+   },
+   {
+    "number": 2548,
+    "ton": 77.0
+   }
+  ]
+ },
+ {
+  "slug": "gingercookie",
+  "name": "Ginger Cookie",
+  "gifts": [
+   {
+    "number": 148225,
+    "ton": 12.0
+   },
+   {
+    "number": 20917,
+    "ton": 12.0
+   },
+   {
+    "number": 33780,
+    "ton": 13.0
+   }
+  ]
+ },
+ {
+  "slug": "hangingstar",
+  "name": "Hanging Star",
+  "gifts": [
+   {
+    "number": 45007,
+    "ton": 18.0
+   },
+   {
+    "number": 6812,
+    "ton": 18.0
+   },
+   {
+    "number": 3175,
+    "ton": 19.0
+   }
+  ]
+ },
+ {
+  "slug": "happybrownie",
+  "name": "Happy Brownie",
+  "gifts": [
+   {
+    "number": 52198,
+    "ton": 9.0
+   },
+   {
+    "number": 53812,
+    "ton": 9.0
+   },
+   {
+    "number": 54488,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "heartlocket",
+  "name": "Heart Locket",
+  "gifts": [
+   {
+    "number": 626,
+    "ton": 1778.0
+   },
+   {
+    "number": 1849,
+    "ton": 1900.0
+   },
+   {
+    "number": 772,
+    "ton": 2000.0
+   }
+  ]
+ },
+ {
+  "slug": "heroichelmet",
+  "name": "Heroic Helmet",
+  "gifts": [
+   {
+    "number": 1195,
+    "ton": 264.0
+   },
+   {
+    "number": 1267,
+    "ton": 270.0
+   },
+   {
+    "number": 2764,
+    "ton": 284.0
+   }
+  ]
+ },
+ {
+  "slug": "hexpot",
+  "name": "Hex Pot",
+  "gifts": [
+   {
+    "number": 26339,
+    "ton": 10.0
+   },
+   {
+    "number": 25859,
+    "ton": 10.0
+   },
+   {
+    "number": 15392,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "hoarsehorse",
+  "name": "Hoarse Horse",
+  "gifts": [
+   {
+    "number": 463,
+    "ton": 197.0
+   },
+   {
+    "number": 2657,
+    "ton": 199.0
+   },
+   {
+    "number": 9500,
+    "ton": 200.0
+   }
+  ]
+ },
+ {
+  "slug": "holidaydrink",
+  "name": "Holiday Drink",
+  "gifts": [
+   {
+    "number": 36682,
+    "ton": 12.0
+   },
+   {
+    "number": 33587,
+    "ton": 12.0
+   },
+   {
+    "number": 39119,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "homemadecake",
+  "name": "Homemade Cake",
+  "gifts": [
+   {
+    "number": 5101,
+    "ton": 10.0
+   },
+   {
+    "number": 2446,
+    "ton": 10.0
+   },
+   {
+    "number": 26321,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "hypnolollipop",
+  "name": "Hypno Lollipop",
+  "gifts": [
+   {
+    "number": 20894,
+    "ton": 9.0
+   },
+   {
+    "number": 34605,
+    "ton": 9.0
+   },
+   {
+    "number": 4104,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "icecream",
+  "name": "Ice Cream",
+  "gifts": [
+   {
+    "number": 246181,
+    "ton": 9.0
+   },
+   {
+    "number": 319224,
+    "ton": 9.0
+   },
+   {
+    "number": 181581,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "inputkey",
+  "name": "Input Key",
+  "gifts": [
+   {
+    "number": 124434,
+    "ton": 12.0
+   },
+   {
+    "number": 65411,
+    "ton": 12.0
+   },
+   {
+    "number": 106797,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "instantramen",
+  "name": "Instant Ramen",
+  "gifts": [
+   {
+    "number": 347252,
+    "ton": 9.0
+   },
+   {
+    "number": 73923,
+    "ton": 9.0
+   },
+   {
+    "number": 280169,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "intelligencecup",
+  "name": "Intelligence Cup",
+  "gifts": [
+   {
+    "number": 108,
+    "ton": 3499.0
+   },
+   {
+    "number": 105,
+    "ton": 3999.0
+   },
+   {
+    "number": 39,
+    "ton": 4000.0
+   }
+  ]
+ },
+ {
+  "slug": "iongem",
+  "name": "Ion Gem",
+  "gifts": [
+   {
+    "number": 1636,
+    "ton": 138.0
+   },
+   {
+    "number": 2213,
+    "ton": 150.0
+   },
+   {
+    "number": 3292,
+    "ton": 150.0
+   }
+  ]
+ },
+ {
+  "slug": "ionicdryer",
+  "name": "Ionic Dryer",
+  "gifts": [
+   {
+    "number": 3491,
+    "ton": 26.0
+   },
+   {
+    "number": 9193,
+    "ton": 27.0
+   },
+   {
+    "number": 9219,
+    "ton": 27.0
+   }
+  ]
+ },
+ {
+  "slug": "jackinthebox",
+  "name": "Jack-in-the-Box",
+  "gifts": [
+   {
+    "number": 89730,
+    "ton": 9.0
+   },
+   {
+    "number": 27486,
+    "ton": 9.0
+   },
+   {
+    "number": 3651,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "jellybunny",
+  "name": "Jelly Bunny",
+  "gifts": [
+   {
+    "number": 65952,
+    "ton": 17.0
+   },
+   {
+    "number": 40884,
+    "ton": 19.0
+   },
+   {
+    "number": 109165,
+    "ton": 19.0
+   }
+  ]
+ },
+ {
+  "slug": "jesterhat",
+  "name": "Jester Hat",
+  "gifts": [
+   {
+    "number": 25874,
+    "ton": 9.0
+   },
+   {
+    "number": 40887,
+    "ton": 9.0
+   },
+   {
+    "number": 99539,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "jinglebells",
+  "name": "Jingle Bells",
+  "gifts": [
+   {
+    "number": 94952,
+    "ton": 18.0
+   },
+   {
+    "number": 3634,
+    "ton": 19.0
+   },
+   {
+    "number": 81174,
+    "ton": 20.0
+   }
+  ]
+ },
+ {
+  "slug": "jollychimp",
+  "name": "Jolly Chimp",
+  "gifts": [
+   {
+    "number": 26747,
+    "ton": 14.0
+   },
+   {
+    "number": 41354,
+    "ton": 14.0
+   },
+   {
+    "number": 63483,
+    "ton": 14.0
+   }
+  ]
+ },
+ {
+  "slug": "joyfulbundle",
+  "name": "Joyful Bundle",
+  "gifts": [
+   {
+    "number": 4810,
+    "ton": 19.0
+   },
+   {
+    "number": 702,
+    "ton": 20.0
+   },
+   {
+    "number": 15133,
+    "ton": 20.0
+   }
+  ]
+ },
+ {
+  "slug": "khabibspapakha",
+  "name": "Khabib’s Papakha",
+  "gifts": [
+   {
+    "number": 23846,
+    "ton": 48.0
+   },
+   {
+    "number": 26429,
+    "ton": 48.0
+   },
+   {
+    "number": 11416,
+    "ton": 53.0
+   }
+  ]
+ },
+ {
+  "slug": "kissedfrog",
+  "name": "Kissed Frog",
+  "gifts": [
+   {
+    "number": 1346,
+    "ton": 85.0
+   },
+   {
+    "number": 1015,
+    "ton": 99.0
+   },
+   {
+    "number": 3300,
+    "ton": 99.0
+   }
+  ]
+ },
+ {
+  "slug": "libertyfigure",
+  "name": "Liberty Figure",
+  "gifts": [
+   {
+    "number": 207546,
+    "ton": 11.0
+   },
+   {
+    "number": 167493,
+    "ton": 11.0
+   },
+   {
+    "number": 170578,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "lightsword",
+  "name": "Light Sword",
+  "gifts": [
+   {
+    "number": 22785,
+    "ton": 13.0
+   },
+   {
+    "number": 23409,
+    "ton": 13.0
+   },
+   {
+    "number": 27645,
+    "ton": 13.0
+   }
+  ]
+ },
+ {
+  "slug": "lolpop",
+  "name": "Lol Pop",
+  "gifts": [
+   {
+    "number": 3450,
+    "ton": 9.0
+   },
+   {
+    "number": 121118,
+    "ton": 9.0
+   },
+   {
+    "number": 155840,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "lootbag",
+  "name": "Loot Bag",
+  "gifts": [
+   {
+    "number": 13369,
+    "ton": 235.0
+   },
+   {
+    "number": 5164,
+    "ton": 239.0
+   },
+   {
+    "number": 4238,
+    "ton": 248.0
+   }
+  ]
+ },
+ {
+  "slug": "lovecandle",
+  "name": "Love Candle",
+  "gifts": [
+   {
+    "number": 595,
+    "ton": 21.0
+   },
+   {
+    "number": 23270,
+    "ton": 24.0,
+    "model": "Porcelain",
+    "backdrop": "Platinum",
+    "symbol": "Dessert"
+   },
+   {
+    "number": 13442,
+    "ton": 24.0
+   }
+  ]
+ },
+ {
+  "slug": "lovepotion",
+  "name": "Love Potion",
+  "gifts": [
+   {
+    "number": 22473,
+    "ton": 28.0
+   },
+   {
+    "number": 6087,
+    "ton": 28.0,
+    "model": "Old Rum",
+    "backdrop": "Navy Blue",
+    "symbol": "Mustang"
+   },
+   {
+    "number": 1269,
+    "ton": 28.0
+   }
+  ]
+ },
+ {
+  "slug": "lowrider",
+  "name": "Low Rider",
+  "gifts": [
+   {
+    "number": 17515,
+    "ton": 135.0,
+    "model": "Lovemobile",
+    "backdrop": "Battleship Grey",
+    "symbol": "Yo Sign"
+   },
+   {
+    "number": 21728,
+    "ton": 135.0,
+    "model": "Grid Runner",
+    "backdrop": "French Blue",
+    "symbol": "Palm Trees"
+   },
+   {
+    "number": 21819,
+    "ton": 135.0
+   }
+  ]
+ },
+ {
+  "slug": "luckylocket",
+  "name": "Lucky Locket",
+  "gifts": [
+   {
+    "number": 6033,
+    "ton": 20.0,
+    "model": "Terra",
+    "backdrop": "Persimmon",
+    "symbol": "Mayan Moth"
+   },
+   {
+    "number": 26623,
+    "ton": 21.0,
+    "model": "Triquetra",
+    "backdrop": "Amber",
+    "symbol": "Magic Hat"
+   },
+   {
+    "number": 3309,
+    "ton": 21.0
+   }
+  ]
+ },
+ {
+  "slug": "lunarsnake",
+  "name": "Lunar Snake",
+  "gifts": [
+   {
+    "number": 119173,
+    "ton": 9.0,
+    "model": "Kinder Garter",
+    "backdrop": "Cobalt Blue",
+    "symbol": "Diamond"
+   },
+   {
+    "number": 65407,
+    "ton": 9.0,
+    "model": "Blue Horizon",
+    "backdrop": "Dark Lilac",
+    "symbol": "Snow Angel"
+   },
+   {
+    "number": 89436,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "lushbouquet",
+  "name": "Lush Bouquet",
+  "gifts": [
+   {
+    "number": 95038,
+    "ton": 12.0,
+    "model": "Oak Crown",
+    "backdrop": "French Blue",
+    "symbol": "Sea Dragon"
+   },
+   {
+    "number": 13234,
+    "ton": 12.0,
+    "model": "Oak Crown",
+    "backdrop": "Rifle Green",
+    "symbol": "Watermelon"
+   },
+   {
+    "number": 20208,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "madpumpkin",
+  "name": "Mad Pumpkin",
+  "gifts": [
+   {
+    "number": 1388,
+    "ton": 20.0,
+    "model": "Golden Boy",
+    "backdrop": "Persimmon",
+    "symbol": "Baphomet"
+   },
+   {
+    "number": 9143,
+    "ton": 20.0,
+    "model": "Unripe",
+    "backdrop": "Chestnut",
+    "symbol": "Bloody Axe"
+   },
+   {
+    "number": 3413,
+    "ton": 21.0
+   }
+  ]
+ },
+ {
+  "slug": "magicpotion",
+  "name": "Magic Potion",
+  "gifts": [
+   {
+    "number": 673,
+    "ton": 100.0,
+    "model": "Black Bile",
+    "backdrop": "Khaki Green",
+    "symbol": "Gold"
+   },
+   {
+    "number": 674,
+    "ton": 100.0,
+    "model": "Tainted Love",
+    "backdrop": "Electric Indigo",
+    "symbol": "Sprout"
+   },
+   {
+    "number": 591,
+    "ton": 110.0
+   }
+  ]
+ },
+ {
+  "slug": "mightyarm",
+  "name": "Mighty Arm",
+  "gifts": [
+   {
+    "number": 2230,
+    "ton": 189.0,
+    "model": "Iron Hook",
+    "backdrop": "Caramel",
+    "symbol": "Serpent"
+   },
+   {
+    "number": 844,
+    "ton": 200.0,
+    "model": "Frankenstein",
+    "backdrop": "Mexican Pink",
+    "symbol": "Banner"
+   },
+   {
+    "number": 1132,
+    "ton": 222.0
+   }
+  ]
+ },
+ {
+  "slug": "minioscar",
+  "name": "Mini Oscar",
+  "gifts": [
+   {
+    "number": 441,
+    "ton": 122.0,
+    "model": "Flexible",
+    "backdrop": "Hunter Green",
+    "symbol": "Seahorse"
+   },
+   {
+    "number": 803,
+    "ton": 123.0,
+    "model": "Caveman",
+    "backdrop": "Pine Green",
+    "symbol": "Greek Helmet"
+   },
+   {
+    "number": 174,
+    "ton": 130.0
+   }
+  ]
+ },
+ {
+  "slug": "miragelamp",
+  "name": "Mirage Lamp",
+  "gifts": [
+   {
+    "number": 122499,
+    "ton": 9.0,
+    "model": "Agrabah",
+    "backdrop": "Rifle Green",
+    "symbol": "Cicada"
+   },
+   {
+    "number": 18672,
+    "ton": 9.0,
+    "model": "Agrabah",
+    "backdrop": "Celtic Blue",
+    "symbol": "Dessert"
+   },
+   {
+    "number": 48373,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "moneypot",
+  "name": "Money Pot",
+  "gifts": [
+   {
+    "number": 32084,
+    "ton": 9.0,
+    "model": "Apiary",
+    "backdrop": "Turquoise",
+    "symbol": "Gingerbread"
+   },
+   {
+    "number": 32229,
+    "ton": 9.0,
+    "model": "Porridge",
+    "backdrop": "Silver Blue",
+    "symbol": "Hamburger"
+   },
+   {
+    "number": 42794,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "moodpack",
+  "name": "Mood Pack",
+  "gifts": [
+   {
+    "number": 67598,
+    "ton": 9.0,
+    "model": "Wanderer",
+    "backdrop": "Chocolate",
+    "symbol": "Sun Mountain"
+   },
+   {
+    "number": 109903,
+    "ton": 9.0,
+    "model": "Bloom Pack",
+    "backdrop": "Hunter Green",
+    "symbol": "Cupcake"
+   },
+   {
+    "number": 180832,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "moonpendant",
+  "name": "Moon Pendant",
+  "gifts": [
+   {
+    "number": 96797,
+    "ton": 13.0,
+    "model": "Golden Moon",
+    "backdrop": "Deep Cyan",
+    "symbol": "Ink Pen"
+   },
+   {
+    "number": 49557,
+    "ton": 13.0,
+    "model": "Ruby Core",
+    "backdrop": "Camo Green",
+    "symbol": "Tetsubin"
+   },
+   {
+    "number": 33271,
+    "ton": 13.0
+   }
+  ]
+ },
+ {
+  "slug": "moussecake",
+  "name": "Mousse Cake",
+  "gifts": [
+   {
+    "number": 131938,
+    "ton": 10.0,
+    "model": "Froggy Pond",
+    "backdrop": "Sapphire",
+    "symbol": "Cat Mask"
+   },
+   {
+    "number": 91813,
+    "ton": 10.0,
+    "model": "Overlook",
+    "backdrop": "Light Olive",
+    "symbol": "Grape"
+   },
+   {
+    "number": 134288,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "mythmask",
+  "name": "Myth Mask",
+  "gifts": [
+   {
+    "number": 191326,
+    "ton": 16.0,
+    "model": "Tribal Warrior",
+    "backdrop": "Cobalt Blue",
+    "symbol": "Knight"
+   },
+   {
+    "number": 132510,
+    "ton": 17.0,
+    "model": "Third Eye",
+    "backdrop": "Carrot Juice",
+    "symbol": "Baseball Cap"
+   },
+   {
+    "number": 124474,
+    "ton": 17.0
+   }
+  ]
+ },
+ {
+  "slug": "nailbracelet",
+  "name": "Nail Bracelet",
+  "gifts": [
+   {
+    "number": 4429,
+    "ton": 190.0,
+    "model": "Explosive",
+    "backdrop": "Malachite",
+    "symbol": "Kashket"
+   },
+   {
+    "number": 1439,
+    "ton": 222.0,
+    "model": "Skyline",
+    "backdrop": "Mustard",
+    "symbol": "Griffon"
+   },
+   {
+    "number": 1164,
+    "ton": 230.0
+   }
+  ]
+ },
+ {
+  "slug": "nekohelmet",
+  "name": "Neko Helmet",
+  "gifts": [
+   {
+    "number": 1767,
+    "ton": 67.0,
+    "model": "Wild Daisy",
+    "backdrop": "Cappuccino",
+    "symbol": "Flamingo"
+   },
+   {
+    "number": 5204,
+    "ton": 77.0,
+    "model": "Red Shift",
+    "backdrop": "Rosewood",
+    "symbol": "Tulip"
+   },
+   {
+    "number": 10051,
+    "ton": 78.0
+   }
+  ]
+ },
+ {
+  "slug": "partysparkler",
+  "name": "Party Sparkler",
+  "gifts": [
+   {
+    "number": 157190,
+    "ton": 11.0,
+    "model": "Punk Pink",
+    "backdrop": "Pure Gold",
+    "symbol": "Santa Hat"
+   },
+   {
+    "number": 20956,
+    "ton": 11.0,
+    "model": "Druidic",
+    "backdrop": "Roman Silver",
+    "symbol": "Phoenix"
+   },
+   {
+    "number": 28462,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "perfumebottle",
+  "name": "Perfume Bottle",
+  "gifts": [
+   {
+    "number": 4261,
+    "ton": 182.0,
+    "model": "№5 L’eau",
+    "backdrop": "Pure Gold",
+    "symbol": "Watermelon"
+   },
+   {
+    "number": 2991,
+    "ton": 200.0,
+    "model": "Luminous",
+    "backdrop": "Fandango",
+    "symbol": "Cicada"
+   },
+   {
+    "number": 725,
+    "ton": 200.0
+   }
+  ]
+ },
+ {
+  "slug": "petsnake",
+  "name": "Pet Snake",
+  "gifts": [
+   {
+    "number": 140953,
+    "ton": 9.0,
+    "model": "Mojito",
+    "backdrop": "Desert Sand",
+    "symbol": "Piggy Bank"
+   },
+   {
+    "number": 15868,
+    "ton": 9.0,
+    "model": "Lollipop",
+    "backdrop": "Desert Sand",
+    "symbol": "Legionary"
+   },
+   {
+    "number": 158969,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "plushpepe",
+  "name": "Plush Pepe",
+  "gifts": [
+   {
+    "number": 1219,
+    "ton": 9999.0,
+    "model": "Fifty Shades",
+    "backdrop": "Jade Green",
+    "symbol": "Totem Bear"
+   },
+   {
+    "number": 1630,
+    "ton": 11500.0,
+    "model": "Fifty Shades",
+    "backdrop": "Fandango",
+    "symbol": "Butterfly"
+   },
+   {
+    "number": 2347,
+    "ton": 12345.0
+   }
+  ]
+ },
+ {
+  "slug": "poolfloat",
+  "name": "Pool Float",
+  "gifts": [
+   {
+    "number": 114837,
+    "ton": 9.0,
+    "model": "Pool Party",
+    "backdrop": "Chocolate",
+    "symbol": "The Eye"
+   },
+   {
+    "number": 197080,
+    "ton": 9.0,
+    "model": "Lizard",
+    "backdrop": "Burgundy",
+    "symbol": "Paper Lantern"
+   },
+   {
+    "number": 111635,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "preciouspeach",
+  "name": "Precious Peach",
+  "gifts": [
+   {
+    "number": 2200,
+    "ton": 360.0,
+    "model": "Cold Iron",
+    "backdrop": "Turquoise",
+    "symbol": "Baphomet"
+   },
+   {
+    "number": 2123,
+    "ton": 400.0,
+    "model": "Party-Ready",
+    "backdrop": "Fandango",
+    "symbol": "Mountain Goat"
+   },
+   {
+    "number": 496,
+    "ton": 400.0
+   }
+  ]
+ },
+ {
+  "slug": "prettyposy",
+  "name": "Pretty Posy",
+  "gifts": [
+   {
+    "number": 108752,
+    "ton": 10.0,
+    "model": "Viva Italia",
+    "backdrop": "Turquoise",
+    "symbol": "Sun Mountain"
+   },
+   {
+    "number": 131915,
+    "ton": 10.0,
+    "model": "Halloween",
+    "backdrop": "Marine Blue",
+    "symbol": "Love Dove"
+   },
+   {
+    "number": 16149,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "rarebird",
+  "name": "Rare Bird",
+  "gifts": [
+   {
+    "number": 7282,
+    "ton": 50.0,
+    "model": "Copper Quack",
+    "backdrop": "Dark Green",
+    "symbol": "Hedgehog"
+   },
+   {
+    "number": 8373,
+    "ton": 55.0,
+    "model": "Necromancer",
+    "backdrop": "Deep Cyan",
+    "symbol": "Hard Hat"
+   },
+   {
+    "number": 1190,
+    "ton": 55.0
+   }
+  ]
+ },
+ {
+  "slug": "recordplayer",
+  "name": "Record Player",
+  "gifts": [
+   {
+    "number": 4769,
+    "ton": 23.0,
+    "model": "Disco Fever",
+    "backdrop": "Indigo Dye",
+    "symbol": "Shortsword"
+   },
+   {
+    "number": 4783,
+    "ton": 23.0,
+    "model": "Disco Fever",
+    "backdrop": "Azure Blue",
+    "symbol": "Beetle"
+   },
+   {
+    "number": 7852,
+    "ton": 23.0
+   }
+  ]
+ },
+ {
+  "slug": "resistancedog",
+  "name": "Resistance Dog",
+  "gifts": [
+   {
+    "number": 13830,
+    "ton": 710.0,
+    "model": "Wolf Shaman",
+    "backdrop": "Ivory White",
+    "symbol": "Royal Crown"
+   },
+   {
+    "number": 3229,
+    "ton": 750.0,
+    "model": "Frankenstein",
+    "backdrop": "Desert Sand",
+    "symbol": "Musical Note"
+   },
+   {
+    "number": 3038,
+    "ton": 777.0
+   }
+  ]
+ },
+ {
+  "slug": "restlessjar",
+  "name": "Restless Jar",
+  "gifts": [
+   {
+    "number": 3192,
+    "ton": 10.0,
+    "model": "Witchcraft",
+    "backdrop": "Copper",
+    "symbol": "Panty"
+   },
+   {
+    "number": 3343,
+    "ton": 10.0,
+    "model": "Miniland",
+    "backdrop": "Deep Cyan",
+    "symbol": "Leprechaun"
+   },
+   {
+    "number": 28646,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "sakuraflower",
+  "name": "Sakura Flower",
+  "gifts": [
+   {
+    "number": 44376,
+    "ton": 19.0,
+    "model": "Crimsonia",
+    "backdrop": "Dark Lilac",
+    "symbol": "Clover"
+   },
+   {
+    "number": 27795,
+    "ton": 20.0,
+    "model": "Yellow Poppy",
+    "backdrop": "Tactical Pine",
+    "symbol": "Hermit Shell"
+   },
+   {
+    "number": 43265,
+    "ton": 20.0
+   }
+  ]
+ },
+ {
+  "slug": "santahat",
+  "name": "Santa Hat",
+  "gifts": [
+   {
+    "number": 30151,
+    "ton": 15.0,
+    "model": "Monosnow",
+    "backdrop": "Rosewood",
+    "symbol": "Eikthyrnir"
+   },
+   {
+    "number": 10131,
+    "ton": 15.0
+   },
+   {
+    "number": 11841,
+    "ton": 15.0
+   }
+  ]
+ },
+ {
+  "slug": "scaredcat",
+  "name": "Scared Cat",
+  "gifts": [
+   {
+    "number": 2202,
+    "ton": 372.0,
+    "model": "Purrlion",
+    "backdrop": "Cobalt Blue",
+    "symbol": "Black Widow"
+   },
+   {
+    "number": 9751,
+    "ton": 372.0
+   },
+   {
+    "number": 18507,
+    "ton": 373.0
+   }
+  ]
+ },
+ {
+  "slug": "sharptongue",
+  "name": "Sharp Tongue",
+  "gifts": [
+   {
+    "number": 7434,
+    "ton": 88.0
+   },
+   {
+    "number": 1070,
+    "ton": 99.0
+   },
+   {
+    "number": 1105,
+    "ton": 99.0
+   }
+  ]
+ },
+ {
+  "slug": "signetring",
+  "name": "Signet Ring",
+  "gifts": [
+   {
+    "number": 13484,
+    "ton": 60.0
+   },
+   {
+    "number": 11180,
+    "ton": 60.0
+   },
+   {
+    "number": 7157,
+    "ton": 60.0
+   }
+  ]
+ },
+ {
+  "slug": "skullflower",
+  "name": "Skull Flower",
+  "gifts": [
+   {
+    "number": 15257,
+    "ton": 23.0
+   },
+   {
+    "number": 8518,
+    "ton": 23.0
+   },
+   {
+    "number": 11159,
+    "ton": 23.0
+   }
+  ]
+ },
+ {
+  "slug": "skystilettos",
+  "name": "Sky Stilettos",
+  "gifts": [
+   {
+    "number": 9370,
+    "ton": 46.0
+   },
+   {
+    "number": 10154,
+    "ton": 48.0
+   },
+   {
+    "number": 11367,
+    "ton": 48.0
+   }
+  ]
+ },
+ {
+  "slug": "sleighbell",
+  "name": "Sleigh Bell",
+  "gifts": [
+   {
+    "number": 13901,
+    "ton": 27.0
+   },
+   {
+    "number": 19831,
+    "ton": 27.0
+   },
+   {
+    "number": 2570,
+    "ton": 27.0
+   }
+  ]
+ },
+ {
+  "slug": "snakebox",
+  "name": "Snake Box",
+  "gifts": [
+   {
+    "number": 133767,
+    "ton": 9.0
+   },
+   {
+    "number": 145706,
+    "ton": 9.0
+   },
+   {
+    "number": 146846,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "snoopcigar",
+  "name": "Snoop Cigar",
+  "gifts": [
+   {
+    "number": 31453,
+    "ton": 28.0
+   },
+   {
+    "number": 94765,
+    "ton": 29.0
+   },
+   {
+    "number": 97886,
+    "ton": 29.0
+   }
+  ]
+ },
+ {
+  "slug": "snoopdogg",
+  "name": "Snoop Dogg",
+  "gifts": [
+   {
+    "number": 128840,
+    "ton": 12.0
+   },
+   {
+    "number": 452539,
+    "ton": 12.0
+   },
+   {
+    "number": 32494,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "snowglobe",
+  "name": "Snow Globe",
+  "gifts": [
+   {
+    "number": 2668,
+    "ton": 15.0
+   },
+   {
+    "number": 15757,
+    "ton": 15.0
+   },
+   {
+    "number": 24756,
+    "ton": 15.0
+   }
+  ]
+ },
+ {
+  "slug": "snowmittens",
+  "name": "Snow Mittens",
+  "gifts": [
+   {
+    "number": 16273,
+    "ton": 15.0
+   },
+   {
+    "number": 17965,
+    "ton": 16.0
+   },
+   {
+    "number": 10265,
+    "ton": 16.0
+   }
+  ]
+ },
+ {
+  "slug": "spicedwine",
+  "name": "Spiced Wine",
+  "gifts": [
+   {
+    "number": 77719,
+    "ton": 10.0
+   },
+   {
+    "number": 78441,
+    "ton": 10.0
+   },
+   {
+    "number": 82310,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "springbasket",
+  "name": "Spring Basket",
+  "gifts": [
+   {
+    "number": 84963,
+    "ton": 11.0
+   },
+   {
+    "number": 87016,
+    "ton": 11.0
+   },
+   {
+    "number": 104717,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "spyagaric",
+  "name": "Spy Agaric",
+  "gifts": [
+   {
+    "number": 6121,
+    "ton": 13.0
+   },
+   {
+    "number": 69190,
+    "ton": 13.0
+   },
+   {
+    "number": 80189,
+    "ton": 13.0
+   }
+  ]
+ },
+ {
+  "slug": "starnotepad",
+  "name": "Star Notepad",
+  "gifts": [
+   {
+    "number": 16171,
+    "ton": 10.0
+   },
+   {
+    "number": 16813,
+    "ton": 10.0
+   },
+   {
+    "number": 17654,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "stellarrocket",
+  "name": "Stellar Rocket",
+  "gifts": [
+   {
+    "number": 10292,
+    "ton": 9.0
+   },
+   {
+    "number": 11296,
+    "ton": 9.0
+   },
+   {
+    "number": 13787,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "surgeboard",
+  "name": "Surge Board",
+  "gifts": [
+   {
+    "number": 15311,
+    "ton": 12.0
+   },
+   {
+    "number": 17197,
+    "ton": 12.0
+   },
+   {
+    "number": 8461,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "swagbag",
+  "name": "Swag Bag",
+  "gifts": [
+   {
+    "number": 130247,
+    "ton": 10.0
+   },
+   {
+    "number": 143802,
+    "ton": 10.0
+   },
+   {
+    "number": 24116,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "swisswatch",
+  "name": "Swiss Watch",
+  "gifts": [
+   {
+    "number": 21137,
+    "ton": 100.0
+   },
+   {
+    "number": 11310,
+    "ton": 111.0
+   },
+   {
+    "number": 13575,
+    "ton": 111.0
+   }
+  ]
+ },
+ {
+  "slug": "tamagadget",
+  "name": "Tama Gadget",
+  "gifts": [
+   {
+    "number": 41435,
+    "ton": 9.0
+   },
+   {
+    "number": 51793,
+    "ton": 9.0
+   },
+   {
+    "number": 35535,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "timelessbook",
+  "name": "Timeless Book",
+  "gifts": [
+   {
+    "number": 16372,
+    "ton": 10.0
+   },
+   {
+    "number": 26268,
+    "ton": 10.0
+   },
+   {
+    "number": 40263,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "tophat",
+  "name": "Top Hat",
+  "gifts": [
+   {
+    "number": 11041,
+    "ton": 19.0
+   },
+   {
+    "number": 1422,
+    "ton": 19.0
+   },
+   {
+    "number": 20935,
+    "ton": 19.0
+   }
+  ]
+ },
+ {
+  "slug": "toybear",
+  "name": "Toy Bear",
+  "gifts": [
+   {
+    "number": 26468,
+    "ton": 50.0
+   },
+   {
+    "number": 27988,
+    "ton": 50.0
+   },
+   {
+    "number": 28039,
+    "ton": 50.0
+   }
+  ]
+ },
+ {
+  "slug": "trappedheart",
+  "name": "Trapped Heart",
+  "gifts": [
+   {
+    "number": 5172,
+    "ton": 36.0
+   },
+   {
+    "number": 18405,
+    "ton": 36.0
+   },
+   {
+    "number": 23708,
+    "ton": 40.0
+   }
+  ]
+ },
+ {
+  "slug": "ufcstrike",
+  "name": "UFC Strike",
+  "gifts": [
+   {
+    "number": 17807,
+    "ton": 34.0
+   },
+   {
+    "number": 2305,
+    "ton": 34.0
+   },
+   {
+    "number": 6063,
+    "ton": 34.0
+   }
+  ]
+ },
+ {
+  "slug": "valentinebox",
+  "name": "Valentine Box",
+  "gifts": [
+   {
+    "number": 11274,
+    "ton": 25.0
+   },
+   {
+    "number": 9312,
+    "ton": 26.0
+   },
+   {
+    "number": 29553,
+    "ton": 29.0
+   }
+  ]
+ },
+ {
+  "slug": "vicecream",
+  "name": "Vice Cream",
+  "gifts": [
+   {
+    "number": 11792,
+    "ton": 9.0
+   },
+   {
+    "number": 200717,
+    "ton": 9.0
+   },
+   {
+    "number": 108444,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "victorymedal",
+  "name": "Victory Medal",
+  "gifts": [
+   {
+    "number": 88669,
+    "ton": 9.0
+   },
+   {
+    "number": 29092,
+    "ton": 9.0
+   },
+   {
+    "number": 23842,
+    "ton": 10.0
+   }
+  ]
+ },
+ {
+  "slug": "vintagecigar",
+  "name": "Vintage Cigar",
+  "gifts": [
+   {
+    "number": 20832,
+    "ton": 77.0
+   },
+   {
+    "number": 15013,
+    "ton": 87.0
+   },
+   {
+    "number": 12225,
+    "ton": 88.0
+   }
+  ]
+ },
+ {
+  "slug": "voodoodoll",
+  "name": "Voodoo Doll",
+  "gifts": [
+   {
+    "number": 19076,
+    "ton": 98.0
+   },
+   {
+    "number": 15620,
+    "ton": 99.0
+   },
+   {
+    "number": 19598,
+    "ton": 99.0
+   }
+  ]
+ },
+ {
+  "slug": "westsidesign",
+  "name": "Westside Sign",
+  "gifts": [
+   {
+    "number": 11127,
+    "ton": 247.0
+   },
+   {
+    "number": 11084,
+    "ton": 248.0
+   },
+   {
+    "number": 11389,
+    "ton": 250.0
+   }
+  ]
+ },
+ {
+  "slug": "whipcupcake",
+  "name": "Whip Cupcake",
+  "gifts": [
+   {
+    "number": 163002,
+    "ton": 9.0
+   },
+   {
+    "number": 110981,
+    "ton": 9.0,
+    "model": "Triple Treat",
+    "backdrop": "Seal Brown",
+    "symbol": "Tooth"
+   },
+   {
+    "number": 80145,
+    "ton": 9.0
+   }
+  ]
+ },
+ {
+  "slug": "winterwreath",
+  "name": "Winter Wreath",
+  "gifts": [
+   {
+    "number": 21657,
+    "ton": 11.0
+   },
+   {
+    "number": 72653,
+    "ton": 12.0,
+    "model": "Honey Dew",
+    "backdrop": "Burnt Sienna",
+    "symbol": "Basketball"
+   },
+   {
+    "number": 3851,
+    "ton": 12.0
+   }
+  ]
+ },
+ {
+  "slug": "witchhat",
+  "name": "Witch Hat",
+  "gifts": [
+   {
+    "number": 50153,
+    "ton": 10.0,
+    "model": "Sorcière",
+    "backdrop": "Emerald",
+    "symbol": "Flying Witch"
+   },
+   {
+    "number": 56648,
+    "ton": 10.0,
+    "model": "Striped",
+    "backdrop": "Cappuccino",
+    "symbol": "Evil Pumpkin"
+   },
+   {
+    "number": 47403,
+    "ton": 11.0
+   }
+  ]
+ },
+ {
+  "slug": "xmasstocking",
+  "name": "Xmas Stocking",
+  "gifts": [
+   {
+    "number": 162990,
+    "ton": 9.0,
+    "model": "Caramel Fest",
+    "backdrop": "Tactical Pine",
+    "symbol": "Tsunami"
+   },
+   {
+    "number": 102370,
+    "ton": 10.0,
+    "model": "Darkvision",
+    "backdrop": "Emerald",
+    "symbol": "Ice Cream"
+   },
+   {
+    "number": 88549,
+    "ton": 10.0
+   }
+  ]
+ }
+]
