@@ -28,6 +28,8 @@ STAR_GIFTS = [("💝", 15), ("🧸", 15), ("🎁", 25), ("🌹", 25), ("🎂", 5
 
 async def main():
     async with Session() as db, db.begin():
+        if not get_settings().is_test and await db.scalar(select(User.id).where(User.is_demo).limit(1)):
+            raise SystemExit("Bu test bazasi: undagi soxta balanslar haqiqiy pulga aylanib qoladi. Production uchun yangi, bo'sh baza oching")
         for c in CATALOG:
             await db.execute(insert(Collection).values(slug=c["slug"], name=c["name"], is_active=True).on_conflict_do_nothing())
         print(len(CATALOG), "kolleksiya yuklandi")

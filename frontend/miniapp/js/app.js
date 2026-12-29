@@ -31,7 +31,8 @@ state.back = () => { if (state.closeSheet) return state.closeSheet(); depth.leng
 state.reload = () => { kept.clear(); return render() };
 
 async function render() {
-  const hash = location.hash.replace(/^#\/?/, "") || "market", tab = TABS.findIndex(t => t[0] === hash), drill = tab < 0;
+  // Telegram ilovani #tgWebAppData=... bilan ochadi: noma'lum manzil bosh sahifa hisoblanadi
+  const path = location.hash.replace(/^#\/?/, ""), hash = ROUTES.some(([r]) => r.test(path)) ? path : "market", tab = TABS.findIndex(t => t[0] === hash), drill = tab < 0;
   if (current) {
     if (TABS.some(t => t[0] === current.hash) && drill) kept.set(current.hash, { ...current, y: scrollY }); else current.stop?.();
     current.el.remove();
@@ -46,7 +47,7 @@ async function render() {
   const me = current = { hash, el, stop: null };
   view.replaceChildren(el); scrollTo(0, 0); bindCards(el);
   on(el, "click", "[data-back]", state.back); on(el, "click", "[data-retry]", state.reload);
-  const [re, page] = ROUTES.find(([r]) => r.test(hash)) || [/^/, market.page];
+  const [re, page] = ROUTES.find(([r]) => r.test(hash));
   try { const stop = await page(el, ...(hash.match(re) || []).slice(1)); current === me ? me.stop = stop : stop?.() }
   catch (e) { if (current === me) el.innerHTML = html`<header class="top"><button class="ib" data-back aria-label="Orqaga">${icon("back")}</button></header>${errorBox(e)}` }
 }

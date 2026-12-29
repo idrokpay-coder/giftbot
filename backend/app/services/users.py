@@ -3,8 +3,11 @@ from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from ..config import get_settings
-from ..models import Admin, Role, User
+from ..models import Admin, Gift, Listing, Role, Transaction, User
 from ..util import utcnow
+from .ledger import move
+
+TEST_BALANCE, TEST_GIFTS = 2_000_000, 3
 
 
 async def upsert_telegram_user(db: AsyncSession, tg: dict, **extra) -> User:
@@ -20,3 +23,20 @@ async def upsert_telegram_user(db: AsyncSession, tg: dict, **extra) -> User:
         await db.execute(insert(Admin).values(user_id=uid, role=Role.owner).on_conflict_do_update(
             index_elements=[Admin.user_id], set_={"role": Role.owner}))
     return user
+
+
+async def give_test_starter(db: AsyncSession, user: User) -> None:
+    """Test rejimi: har kim bir marta test balansi va demo sotuvchilardan bir nechta Gift oladi.
+
+    Chaqiruvchi foydalanuvchi qatorini qulflagan bo'lishi kerak (upsert_telegram_user qulflaydi).
+    """
+    if not get_settings().is_test or await db.scalar(select(Transaction.id).where(
+            Transaction.user_id == user.id, Transaction.ref_type == "test_starter").limit(1)):
+        return
+    await move(db, user.id, TEST_BALANCE, "adjustment", "test_starter", user.id, "Test balansi")
+    free = (await db.scalars(select(Gift).join(User, User.id == Gift.owner_id).where(
+        User.is_demo, ~select(Listing.id).where(Listing.gift_id == Gift.id).exists())
+        .order_by(User.telegram_id.desc(), Gift.id).limit(TEST_GIFTS).with_for_update(of=Gift, skip_locked=True))).all()
+    for g in free:
+        g.owner_id, g.ownership_verified_at = user.id, utcnow()
+    await db.flush()

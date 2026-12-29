@@ -1,3 +1,4 @@
+import asyncio
 import io
 import re
 import secrets
@@ -74,14 +75,23 @@ async def me(db: DB, user: CurrentUser):
 
 @router.get("/me/gifts")
 async def my_gifts(db: DB, user: CurrentUser):
-    """Foydalanuvchi egalik qiladigan Giftlar: productionda Telegramdan, test rejimida bazadan."""
+    """Foydalanuvchi egalik qiladigan Giftlar: Telegram profilidan. Test rejimida bazadagi test Giftlari ham qo'shiladi."""
+    out, real = [], []
     if get_settings().is_test:
         rows = (await db.scalars(select(Gift).where(Gift.owner_id == user.id).order_by(Gift.id))).all()
         out = [S.gift(g) for g in rows]
+        if not user.is_demo:
+            try:
+                real = await asyncio.wait_for(telegram.owned_gifts(user.telegram_id), 8)
+            except (AppError, TimeoutError):
+                pass   # test Giftlari baribir ko'rinadi
     else:
+        real = await telegram.owned_gifts(user.telegram_id)
+    known = {g["slug"] for g in out}
+    real = [g for g in real if g["slug"] not in known]
+    if real:
         cols = {c.slug: c for c in (await db.scalars(select(Collection))).all()}
-        out = []
-        for g in await telegram.owned_gifts(user.telegram_id):
+        for g in real:
             slug = g["slug"].rsplit("-", 1)[0]
             col = cols.get(slug)
             if not col:   # Telegramda yangi chiqqan kolleksiya

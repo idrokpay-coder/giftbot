@@ -21,7 +21,7 @@ def init(token=TOKEN, age=0, **over):
 async def test_login_creates_user(anon):
     t = (await anon("POST", "/auth/telegram", json={"init_data": init()}))["token"]
     me = await anon("GET", "/me", headers={"Authorization": f"Bearer {t}"})
-    assert me["telegram_id"] == 777 and me["balance"] == 0 and me["role"] is None
+    assert me["telegram_id"] == 777 and me["role"] is None
 
 
 @pytest.mark.parametrize("raw", [init(token="1:WRONG"), init(age=7200), init().replace("777", "778"), "", "hash=1", init() + "&auth_date=1"])
@@ -85,3 +85,21 @@ async def test_roles(make_user):
     await fin("POST", f"/admin/users/{user.id}/balance", 403, json={"amount": 1, "reason": "sabab bor"})
     await own("POST", "/admin/admins", 201, json={"telegram_id": 10_000 + 0 + (await user("GET", "/me"))["telegram_id"] - 10_000, "role": "finance"})
     await user("GET", "/admin/payments")
+
+
+async def test_new_test_user_gets_starter_once(anon, make_user, make_listing):
+    from sqlalchemy import select
+    from backend.app.db import Session
+    from backend.app.models import Transaction, User
+    tokens_ = [(await anon("POST", "/auth/telegram", json={"init_data": init()}))["token"] for _ in range(2)]
+    me = (await anon("GET", "/me", headers={"Authorization": f"Bearer {tokens_[1]}"}))
+    async with Session() as db:
+        uid = await db.scalar(select(User.id).where(User.telegram_id == me["telegram_id"]))
+        rows = (await db.scalars(select(Transaction).where(Transaction.user_id == uid, Transaction.ref_type == "test_starter"))).all()
+    assert len(rows) == 1 and me["balance"] == 2_000_000
+
+
+async def test_no_starter_in_production(anon, cfg):
+    cfg(app_mode="production")
+    t = (await anon("POST", "/auth/telegram", json={"init_data": init(user='{"id": 987001, "first_name": "Prod"}')}))["token"]
+    assert (await anon("GET", "/me", headers={"Authorization": f"Bearer {t}"}))["balance"] == 0

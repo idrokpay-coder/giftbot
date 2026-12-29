@@ -9,7 +9,7 @@ from ..auth.telegram import validate_init_data
 from ..config import get_settings
 from ..errors import AppError
 from ..models import User
-from ..services.users import upsert_telegram_user
+from ..services.users import give_test_starter, upsert_telegram_user
 
 router = APIRouter(prefix="/auth", tags=["auth"], dependencies=[Depends(limit("auth", 30, 60))])
 
@@ -33,6 +33,7 @@ async def telegram_login(body: InitData, db: DB):
     user = await upsert_telegram_user(db, tg)
     if user.is_banned:
         raise AppError("Hisobingiz bloklangan", 403, "banned")
+    await give_test_starter(db, user)
     return {"token": tokens.issue(user.id)}
 
 

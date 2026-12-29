@@ -33,6 +33,13 @@ async def schema():
     _pg.cleanup()
 
 
+@pytest.fixture(autouse=True)
+def no_telegram_gifts(monkeypatch):
+    async def none(_):
+        return []
+    monkeypatch.setattr("backend.app.services.telegram.owned_gifts", none)
+
+
 @pytest.fixture
 def cfg(monkeypatch):
     s = get_settings()
