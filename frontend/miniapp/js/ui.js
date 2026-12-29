@@ -34,7 +34,7 @@ export function bindCards(root) {
 export const avatar = (u, big = "") => u.photo ? html`<img class="ava ${big}" src="${u.photo}" alt="" referrerpolicy="no-referrer">` : html`<span class="ava ${big}" style="background:hsl(${(u.id * 67) % 360} 42% 38%)">${(u.name || "?")[0].toUpperCase()}</span>`;
 export const top = (title, right = "") => html`<header class="top"><h1>${title}</h1>${right}</header>`;
 export const sub = title => html`<header class="top"><button class="ib" data-back aria-label="Orqaga">${icon("back")}</button><h1>${title}</h1></header>`;
-export const testNote = () => state.cfg.test_mode ? html`<span class="test">Test rejimi: pul va Giftlar haqiqiy emas</span>` : "";
+export const testNote = () => state.cfg.test_mode ? html`<span class="test">${state.cfg.real_feed ? "Giftlar ro'yxati haqiqiy, pul va bitimlar hozircha test" : "Test rejimi: pul va Giftlar haqiqiy emas"}</span>` : "";
 
 const ART = {
   box: '<path d="M26 52h80v44H26z" fill="#26262f" stroke="#44444f" stroke-width="3"/><path d="M26 52 12 38h42l12 14 12-14h42l-14 14" fill="#202027" stroke="#44444f" stroke-width="3" stroke-linejoin="round"/><path d="M66 34c-7-16-22-12-18-3 2 4 10 4 18 3 8 1 16 1 18-3 4-9-11-13-18 3z" fill="none" stroke="#FF8A3D" stroke-width="4"/>',

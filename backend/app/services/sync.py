@@ -6,7 +6,8 @@ from sqlalchemy import select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from ..models import Collection, Gift, Listing, ListingStatus, StarGift
+from ..config import get_settings
+from ..models import Collection, Gift, Listing, ListingStatus, StarGift, User
 from ..util import utcnow
 from . import marketapp, telegram
 from .deals import provider_price_uzs
@@ -31,6 +32,7 @@ async def sync_star_gifts(db: AsyncSession) -> int:
 async def sync_marketapp(db: AsyncSession) -> int:
     """Ijaraga va sotuvga qo'yilgan barcha Giftlarni bazaga ko'chiradi."""
     api, cfg, started = marketapp.client(), await get_all(db), utcnow()
+    pages = get_settings().marketapp_pages
     cols: dict[str, int] = {}
     known = {c.slug: c for c in (await db.scalars(select(Collection))).all()}
     for c in await api.gift_collections():
@@ -43,24 +45,31 @@ async def sync_marketapp(db: AsyncSession) -> int:
         await db.flush()
         cols[c["address"]] = row.id
     offers: dict[str, dict] = {}
-    async for page in api.rentable():
+    async for page in api.rentable(pages):
         for i in page:
             if not i.get("is_sellable_during_rent"):   # ijara o'rtasida sotilib ketadiganlar olinmaydi
                 offers[i["nft_address"]] = {**i, "nft_name": i["nft_name"], "rent": int(i["price_per_day"]),
                                             "min_days": max(1, -(-i["min_duration"] // 86400)), "max_days": i["max_duration"] // 86400}
-    async for page in api.on_sale():
+    async for page in api.on_sale(pages):
         for i in page:
             if i["currency"] in ("GRAM", "TON") and not i.get("is_restricted") and not i.get("is_banned"):
                 offers.setdefault(i["address"], {**i, "nft_name": i["name"]})["sale"] = int(i["min_bid"])
     count = 0
-    by_slug = {c.slug: c.id for c in (await db.scalars(select(Collection))).all()}
+    by_slug = {c.slug: c for c in (await db.scalars(select(Collection))).all()}
+    by_id = {c.id: c for c in by_slug.values()}
     for address, o in offers.items():
         m = re.match(r"(.+?)\s*#(\d+)$", o["nft_name"])
         if not m:
             continue
-        col_id = cols.get(o.get("collection_address")) or by_slug.get(slugify(m[1]))
-        if not col_id:
+        slug = slugify(m[1])
+        col = by_id.get(cols.get(o.get("collection_address"))) or by_slug.get(slug) or by_slug.get(slug + "s")
+        if not col:
             continue
+        if col.slug == slug + "s" and slug not in by_slug:   # Gift havolasi va rasmi birlikdagi nom bilan ochiladi
+            del by_slug[col.slug]
+            col.slug, col.name = slug, m[1]
+            by_slug[slug] = col
+        col_id = col.id
         attrs = {a["trait_type"].lower(): str(a["value"]) for a in o.get("attributes", [])}
         vals = {"nft_address": address, "model": attrs.get("model"), "backdrop": attrs.get("backdrop"), "symbol": attrs.get("symbol")}
         gift_id = await db.scalar(insert(Gift).values(collection_id=col_id, number=int(m[2]), **vals).on_conflict_do_update(
@@ -85,5 +94,8 @@ async def sync_marketapp(db: AsyncSession) -> int:
     await db.flush()
     await db.execute(update(Listing).where(Listing.source == "marketapp", Listing.status == "active", Listing.synced_at < started)
                      .values(status=ListingStatus.removed))
+    if count and get_settings().is_test:   # haqiqiy Giftlar kelgach, demo sotuvchilar e'lonlari kerak emas
+        await db.execute(update(Listing).where(Listing.source == "user", Listing.status == "active", Listing.seller_id.in_(
+            select(User.id).where(User.is_demo))).values(status=ListingStatus.removed))
     log.info("MarketApp: %s ta e'lon", count)
     return count

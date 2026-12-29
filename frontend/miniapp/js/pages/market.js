@@ -8,15 +8,15 @@ export const header = title => top(title, html`<button class="chipbal num" data-
 export const bindHeader = root => on(root, "click", "[data-topup]", async () => await topup() && state.reload());
 
 /** Qidiruv, kolleksiya, saralash va cheksiz ro'yxat. Bozor va Ijara sahifalari ishlatadi. */
-export async function catalog(root, mode) {
-  const q = { q: "", sort: "new", collection_id: "", mode, offset: 0 }; let busyNow = false, end = false, run = 0, timer;
+export async function catalog(root, mode, busy = false) {
+  const q = { q: "", sort: "new", collection_id: "", mode, busy, offset: 0 }; let busyNow = false, end = false, run = 0, timer;
   root.innerHTML = html`<div class="search">${icon("search")}<input class="input" type="search" placeholder="Nomi, raqami yoki modeli" aria-label="Qidirish" enterkeyhint="search"></div>
-    <div class="scroll" data-cols></div><div class="count"><span data-total></span><button data-sort>${icon("filter")}<span>${SORTS[0][1]}</span></button></div><div data-list>${skeletons()}</div><div data-end style="height:1px"></div>`;
+    <div class="scroll cols" data-cols></div><div class="count"><span data-total></span><button data-sort>${icon("filter")}<span>${SORTS[0][1]}</span></button></div><div data-list>${skeletons()}</div><div data-end style="height:1px"></div>`;
   const $ = s => root.querySelector(s), list = $("[data-list]");
-  const cols = await api.get("/collections").catch(() => []);
+  const cols = await api.get(`/collections?mode=${mode}&busy=${busy}`).catch(() => []);
   const drawCols = () => {
     const sel = cols.find(c => c.id == q.collection_id), shown = cols.slice(0, 14); if (sel && !shown.includes(sel)) shown.unshift(sel);
-    $("[data-cols]").innerHTML = html`<button class="chip ${q.collection_id ? "" : "on"}" data-c="">Hammasi</button><button class="chip" data-allcols>${icon("list")}Kolleksiyalar</button>${shown.map(c => html`<button class="chip ${c === sel ? "on" : ""}" data-c="${c.id}">${img(`/api/img/collection/${c.slug}`)}${c.name}</button>`)}`;
+    $("[data-cols]").innerHTML = html`<button class="col ${q.collection_id ? "" : "on"}" data-c=""><i>${icon("gift")}</i><span>Barchasi</span></button>${shown.map(c => html`<button class="col ${c === sel ? "on" : ""}" data-c="${c.id}"><i>${img(`/api/img/collection/${c.slug}`)}<em class="num">${c.count}</em></i><span>${c.name}</span></button>`)}${cols.length > shown.length ? html`<button class="col" data-allcols><i>${icon("list")}</i><span>Yana ${cols.length - shown.length} ta</span></button>` : ""}`;
   };
   async function load(reset) {
     if (reset) { q.offset = 0; end = false; run++ } else if (busyNow || end) return;
@@ -26,7 +26,7 @@ export async function catalog(root, mode) {
       const p = new URLSearchParams(Object.entries(q).filter(([, v]) => v !== "")); const r = await api.get("/listings?" + p);
       if (my !== run) return;
       $("[data-total]").textContent = `${fmt(r.total)} ta Gift`;
-      if (reset) list.innerHTML = r.items.length ? html`<div class="grid"></div>` : empty("find", "Hech narsa topilmadi", "Boshqa nom yozing yoki kolleksiyani almashtiring", html`<button class="btn" data-reset>Filtrni tozalash</button>`);
+      if (reset) list.innerHTML = r.items.length ? html`<div class="grid"></div>` : busy && !q.q && !q.collection_id ? empty("clock", "Band Gift yo'q", "Ijaraga olingan Giftlar muddati tugaguncha shu yerda turadi") : empty("find", "Hech narsa topilmadi", "Boshqa nom yozing yoki kolleksiyani almashtiring", html`<button class="btn" data-reset>Filtrni tozalash</button>`);
       list.querySelector(".grid")?.insertAdjacentHTML("beforeend", r.items.map(l => giftCard(l)).join(""));
       q.offset += r.items.length; end = q.offset >= r.total || !r.items.length;
     } catch (e) { if (my === run) { if (reset) list.innerHTML = empty("find", "Ro'yxat ochilmadi", e.message, html`<button class="btn" data-again>Qayta urinish</button>`); else fail(e); end = true } }

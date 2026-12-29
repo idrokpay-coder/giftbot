@@ -24,13 +24,16 @@ async def config(db: DB):
             "max_rent_days", "min_withdrawal", "min_topup", "max_topup", "star_topup_rate", "shop_enabled", "transfer_hours",
             "listing_approval", "support_username")
     news = (await db.scalars(select(Announcement).where(Announcement.is_active).order_by(Announcement.id.desc()).limit(3))).all()
-    return {"app_name": s.app_name, "test_mode": s.is_test, "bot_username": s.bot_username, "payment_methods": payments.providers(),
+    return {"app_name": s.app_name, "test_mode": s.is_test, "real_feed": s.market_feed, "bot_username": s.bot_username, "payment_methods": payments.providers(),
             "settings": {k: cfg[k] for k in keys}, "announcements": [{"id": a.id, "title": a.title, "body": a.body} for a in news]}
 
 
 @router.get("/collections")
-async def collections(db: DB, all: bool = False):
-    n = func.count(Listing.id).filter(Listing.status == "active")
+async def collections(db: DB, all: bool = False, mode: Literal["all", "sale", "rent"] = "all", busy: bool = False):
+    live = [Listing.status == ("rented" if busy else "active")]
+    if mode != "all":
+        live.append((Listing.rent_price if mode == "rent" else Listing.sale_price).is_not(None))
+    n = func.count(Listing.id).filter(*live)
     rows = await db.execute(select(Collection.id, Collection.name, Collection.slug, n.label("n"))
                             .outerjoin(Gift, Gift.collection_id == Collection.id).outerjoin(Listing, Listing.gift_id == Gift.id)
                             .where(Collection.is_active).group_by(Collection.id).order_by(n.desc(), Collection.name))
@@ -44,12 +47,12 @@ async def favorites_of(db, user) -> set[int]:
 @router.get("/listings")
 async def listings(db: DB, user: CurrentUser, mode: Literal["all", "sale", "rent"] = "all", q: str = Query("", max_length=80),
                    collection_id: list[int] = Query([], max_length=50), model: str = Query("", max_length=128),
-                   sort: Literal["new", "price_asc", "price_desc", "popular"] = "new", favorites: bool = False,
+                   sort: Literal["new", "price_asc", "price_desc", "popular"] = "new", favorites: bool = False, busy: bool = False,
                    min_price: int | None = Query(None, ge=0), max_price: int | None = Query(None, ge=0),
                    offset: int = Query(0, ge=0, le=100_000), limit: int = Query(20, ge=1, le=50)):
     price = Listing.rent_price if mode == "rent" else Listing.sale_price if mode == "sale" else func.coalesce(Listing.sale_price, Listing.rent_price)
     stmt = select(Listing).join(Gift, Gift.id == Listing.gift_id).join(Collection, Collection.id == Gift.collection_id)
-    where = [Listing.status.in_(LIVE if favorites else ("active",)), Collection.is_active]
+    where = [Listing.status.in_(LIVE if favorites else ("rented",) if busy else ("active",)), Collection.is_active]
     if mode == "sale":
         where.append(Listing.sale_price.is_not(None))
     if mode == "rent":

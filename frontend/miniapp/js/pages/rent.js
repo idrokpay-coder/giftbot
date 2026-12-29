@@ -8,20 +8,24 @@ export const rentalRow = r => html`<a class="deal" href="#/rental/${r.id}">${rin
 const OPEN = ["processing", "needs_review", "active", "returning"];
 
 export async function page(root) {
-  root.innerHTML = html`${header("Ijara")}${testNote()}<div class="seg" role="tablist"><button class="on" data-t="find">Topish</button><button data-t="mine">Ijaralarim</button><button data-t="old">Tarix</button></div><div data-body></div>`;
+  root.innerHTML = html`${header("Ijara")}${testNote()}<div class="seg" role="tablist"><button class="on" data-t="find">Ochiq<em class="num" data-n="find"></em></button><button data-t="busy">Band<em class="num" data-n="busy"></em></button><button data-t="mine">Mening<em class="num" data-n="mine"></em></button></div><div data-body></div>`;
   bindHeader(root); const body = root.querySelector("[data-body]"); let stop, run = 0;
   const show = async t => {
     const my = ++run; stop?.(); stop = null; root.querySelectorAll("[data-t]").forEach(b => b.classList.toggle("on", b.dataset.t === t));
     const box = document.createElement("div"); body.replaceChildren(box);
-    if (t === "find") { const s = await catalog(box, "rent"); my === run ? stop = s : s(); return }
+    if (t !== "mine") { const s = await catalog(box, "rent", t === "busy"); my === run ? stop = s : s(); return }
     box.innerHTML = lines();
     try {
-      const all = (await api.get("/rentals")).filter(r => OPEN.includes(r.status) === (t === "mine")); if (my !== run) return;
-      box.innerHTML = all.length ? html`${all.map(rentalRow)}` : t === "mine" ? empty("clock", "Faol ijara yo'q", "Giftni bir kundan boshlab ijaraga olish mumkin", html`<button class="btn primary" data-t="find">Gift tanlash</button>`) : empty("box", "Tarix bo'sh", "Tugagan ijaralar shu yerda ko'rinadi");
+      const all = await api.get("/rentals"); if (my !== run) return;
+      const now = all.filter(r => OPEN.includes(r.status)), old = all.filter(r => !OPEN.includes(r.status));
+      box.innerHTML = html`${now.length ? now.map(rentalRow) : empty("clock", "Faol ijara yo'q", "Giftni bir kundan boshlab ijaraga olish mumkin", html`<button class="btn primary" data-t="find">Gift tanlash</button>`)}${old.length ? html`<h2>Tarix</h2>${old.map(rentalRow)}` : ""}`;
       tick();
     } catch (e) { if (my === run) box.innerHTML = empty("find", "Ochilmadi", e.message, html`<button class="btn" data-t="${t}">Qayta urinish</button>`) }
   };
   on(root, "click", "[data-t]", b => { haptic(); show(b.dataset.t) });
+  const count = (k, p) => p.then(n => { root.querySelector(`[data-n="${k}"]`).textContent = fmt(n) }).catch(() => { });
+  count("find", api.get("/listings?mode=rent&limit=1").then(r => r.total)); count("busy", api.get("/listings?mode=rent&busy=true&limit=1").then(r => r.total));
+  count("mine", api.get("/rentals").then(r => r.filter(x => OPEN.includes(x.status)).length));
   await show("find");
   return () => { run++; stop?.() };
 }

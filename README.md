@@ -42,6 +42,9 @@ qolishi uchun disk ulang va `UPLOAD_DIR` ni o'sha papkaga qarating.
 
 Production uchun **yangi, bo'sh baza** oching: test bazasidagi demo pullar haqiqiy balansga aylanib qolmasin.
 
+**Test rejimida haqiqiy Giftlar:** faqat `MARKETAPP_TOKEN` ni kiriting. MarketApp'dagi haqiqiy ijara va sotuv e'lonlari
+har 5 daqiqada yangilanadi, demo e'lonlar yashiriladi, bitim va pul esa soxta qoladi. TON hamyon kerak emas.
+
 ## Ijara qanday ishlaydi
 
 - **Tashqi bozor (MarketApp):** server Giftni TON orqali ijaraga oladi, mijoz profilida ko'rsatadi. Muddat tugagach
@@ -60,7 +63,7 @@ Muddatida o'tkazilmasa, pul qaytadi. TON'dan profilga ulangan (ijaradagi) Giftla
 | Xizmat | Nima uchun | Kerak | Hujjat |
 |---|---|---|---|
 | Telegram Bot API | kirish, egalik, xabarlar, Stars, oddiy Giftlar | BotFather tokeni; oddiy Gift yuborish uchun bot balansida Stars | core.telegram.org/bots/api |
-| MarketApp (norasmiy, uchinchi tomon) | NFT ijara va xarid, Stars, Premium | API token (ayrim qismi pullik), TON hamyon | api.marketapp.ws/docs |
+| MarketApp (norasmiy, uchinchi tomon) | NFT ijara va xarid, Stars, Premium | API token (ayrim qismi pullik), TON hamyon | api.marketapp.org/docs |
 | Payme Business | to'ldirish | merchant shartnomasi | developer.help.paycom.uz |
 | Click SHOP API | to'ldirish | merchant shartnomasi | docs.click.uz |
 

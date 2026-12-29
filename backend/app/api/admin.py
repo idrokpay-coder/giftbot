@@ -436,7 +436,7 @@ async def put_settings(changes: dict, request: Request, db: DB, actor: need("set
 @router.post("/sync")
 async def run_sync(request: Request, db: DB, actor: need("settings.edit")):
     out = {}
-    if get_settings().marketapp_enabled:
+    if get_settings().market_feed:
         out["marketapp"] = await sync.sync_marketapp(db)
     if telegram.get_bot():
         out["star_gifts"] = await sync.sync_star_gifts(db)

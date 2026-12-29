@@ -43,7 +43,8 @@ class Settings(BaseSettings):
 
     marketapp_enabled: bool = False
     marketapp_token: str = ""
-    marketapp_url: str = "https://api.marketapp.ws"
+    marketapp_url: str = "https://api.marketapp.org"
+    marketapp_pages: int = 5   # har yangilashda ijara va sotuvdan 100 tadan nechta sahifa olinadi
     ton_mnemonic: str = ""
     ton_wallet_version: Literal["v3r2", "v4r2", "v5r1"] = "v5r1"
     ton_wallet_address: str = ""
@@ -68,6 +69,11 @@ class Settings(BaseSettings):
         return self.app_mode == "test"
 
     @property
+    def market_feed(self) -> bool:
+        """Haqiqiy e'lonlar ro'yxati. Test rejimida token yetarli: ro'yxat haqiqiy, bitim va pul soxta."""
+        return bool(self.marketapp_token) and (self.is_test or self.marketapp_enabled)
+
+    @property
     def demo_login(self) -> bool:
         """Parolsiz demo kirish faqat mahalliy kompyuterda. Internetdagi test serverida hech qachon yoqilmaydi."""
         return self.is_test and not self.public_url.startswith("https://")
@@ -90,7 +96,7 @@ class Settings(BaseSettings):
             if len(self.secret_key) < 32 or self.secret_key.startswith("dev-only"):
                 problems.append("SECRET_KEY kamida 32 belgili tasodifiy qiymat bo'lsin")
         if self.is_test and (self.click_enabled or self.payme_enabled or self.stars_enabled or self.marketapp_enabled):
-            problems.append("Test rejimida haqiqiy to'lov yoki MarketApp yoqilmaydi. APP_MODE=production qiling")
+            problems.append("Test rejimida haqiqiy to'lov yoki MARKETAPP_ENABLED yoqilmaydi (ro'yxat uchun MARKETAPP_TOKEN yetarli)")
         if self.click_enabled and not (self.click_service_id and self.click_merchant_id and self.click_secret_key):
             problems.append("CLICK_ENABLED uchun CLICK_* kalitlari kerak")
         if self.payme_enabled and not (self.payme_merchant_id and self.payme_key):

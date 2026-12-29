@@ -222,7 +222,7 @@ async def run_notifications() -> None:
 
 
 async def run_sync() -> None:
-    if get_settings().marketapp_enabled:
+    if get_settings().market_feed:
         async with Session() as db, db.begin():
             await sync.sync_marketapp(db)
 

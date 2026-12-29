@@ -240,3 +240,39 @@ async def test_market_queries(make_user, make_listing):
     assert (await u("GET", "/listings?favorites=true"))["total"] == 1
     await u("DELETE", f"/favorites/{g['id']}")
     assert (await u("GET", "/me"))["stats"]["favorites"] == 0
+
+
+async def test_real_feed_in_test_mode(make_user, make_listing, cfg, monkeypatch):
+    """Token yetarli: haqiqiy e'lonlar keladi, demo e'lonlar yashirinadi, ijara soxta va TON yuborilmaydi."""
+    from backend.app.config import get_settings
+    from backend.app.models import User
+    from backend.app.services import sync
+    async def never(tx): raise AssertionError("test rejimida TON yuborilmasin")
+    class Feed:
+        async def gift_collections(self): return [{"name": "Zz Feeds", "address": "EQcol"}]
+        async def rentable(self, n):
+            yield [{"nft_address": "EQnft1", "nft_name": "Zz Feed #12963", "price_per_day": str(10**9), "min_duration": 86400,
+                    "max_duration": 86400 * 5, "is_sellable_during_rent": False, "attributes": [{"trait_type": "Model", "value": "Box"}]}]
+        async def on_sale(self, n):
+            yield [{"address": "EQnft2", "name": "Zz Feed #7", "collection_address": "EQcol", "min_bid": str(5 * 10**9), "currency": "TON", "attributes": []}]
+    assert not get_settings().market_feed
+    cfg(marketapp_token="t")
+    assert get_settings().market_feed
+    monkeypatch.setattr(marketapp, "client", lambda: Feed())
+    monkeypatch.setattr(ton, "send", never)
+    seller, renter = await make_user(), await make_user(10**7)
+    demo, own = await make_listing(seller), await make_listing(await make_user())
+    async with Session() as db, db.begin():
+        (await db.get(User, seller.id)).is_demo = True
+    async with Session() as db, db.begin():
+        assert await sync.sync_marketapp(db) == 2
+    async with Session() as db:
+        lid = lambda v: v if isinstance(v, int) else v["id"] if isinstance(v, dict) else v.id
+        assert (await db.get(Listing, lid(demo))).status == "removed" and (await db.get(Listing, lid(own))).status == "active"
+    x = (await renter("GET", "/listings?mode=rent&q=Zz Feed"))["items"][0]
+    assert x["source"] == "marketapp" and x["gift"]["model"] == "Box" and x["max_days"] == 5
+    r = await renter("POST", "/rentals", 201, json={"listing_id": x["id"], "days": 1, "expected_total": x["rent_price"], "idempotency_key": "feed-rent-0001"})
+    await worker.run_marketapp(); await worker.run_simulated()
+    assert (await renter("GET", f"/rentals/{r['id']}"))["status"] == "active"
+    assert (await renter("GET", "/listings?mode=rent&busy=true&q=Zz Feed"))["total"] == 1
+    assert [c["count"] for c in await renter("GET", "/collections?mode=rent&busy=true") if c["name"].startswith("Zz")] == [1]

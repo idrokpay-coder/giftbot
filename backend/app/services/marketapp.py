@@ -1,4 +1,4 @@
-"""MarketApp API mijozi (https://api.marketapp.ws/docs). Uchinchi tomon xizmati, Telegramga tegishli emas."""
+"""MarketApp API mijozi (https://api.marketapp.org/docs). Uchinchi tomon xizmati, Telegramga tegishli emas."""
 import httpx
 
 from ..config import get_settings
@@ -38,8 +38,8 @@ class MarketApp:
             if not cursor or not page["items"]:
                 return
 
-    def rentable(self, max_pages=10): return self._pages("/v1/rent/gifts/", max_pages)
-    def on_sale(self, max_pages=10): return self._pages("/v1/gifts/onsale/", max_pages)
+    def rentable(self, max_pages=5): return self._pages("/v1/rent/gifts/", max_pages)
+    def on_sale(self, max_pages=5): return self._pages("/v1/gifts/onsale/", max_pages)
 
     async def nft(self, address: str) -> dict: return await self._call("GET", f"/v1/nfts/{address}/")
 
@@ -79,7 +79,7 @@ _client: MarketApp | None = None
 
 def client() -> MarketApp:
     global _client
-    if not get_settings().marketapp_enabled:
+    if not get_settings().market_feed:
         raise AppError("Tashqi bozor ulanmagan", 503)
     if _client is None:
         _client = MarketApp()
