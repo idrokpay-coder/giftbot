@@ -74,13 +74,13 @@ async def paid(m: Message):
         await payments.mark_paid(db, payment_id(pay.invoice_payload), pay.telegram_payment_charge_id, stars=pay.total_amount)
 
 
-async def main():
+async def main(handle_signals: bool = True):
     bot = telegram.get_bot()
     if not bot:
         raise SystemExit("BOT_TOKEN .env faylida ko'rsatilmagan")
     if https:
         await bot.set_chat_menu_button(menu_button=MenuButtonWebApp(text="Bozor", web_app=WebAppInfo(url=s.public_url)))
-    await dp.start_polling(bot)
+    await dp.start_polling(bot, handle_signals=handle_signals)
 
 
 if __name__ == "__main__":
